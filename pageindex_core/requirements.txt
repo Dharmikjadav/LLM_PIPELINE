@@ -1,0 +1,7 @@
+# pageindex_core — TOC-first tree builder ported from VectifyAI/PageIndex.
+# Additional deps beyond what the rest of the project already needs.
+litellm>=1.50
+pyyaml>=6.0
+pypdf>=4.0          # successor to PyPDF2 (which is deprecated)
+pymupdf>=1.26
+python-dotenv>=1.0

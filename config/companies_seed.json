@@ -1,0 +1,153 @@
+{
+  "_meta": {
+    "description": "Seed companies for sector-aware KPI extraction. Each entry maps a known Indian listed firm to its sector / subsector, an Indian fiscal-year-end month (3 = March), and a list of aliases the classifier scans for in the first few pages of the annual report.",
+    "schema_version": 1,
+    "sectors": [
+      "formulations",
+      "api_bulk_drug",
+      "biotechnology",
+      "hospitals_healthcare",
+      "nutraceuticals",
+      "medical_devices",
+      "ophthalmic",
+      "animal_health",
+      "ayurveda",
+      "non_pharma"
+    ]
+  },
+  "companies": [
+    {
+      "company_id": "sun_pharma",
+      "name": "Sun Pharmaceutical Industries Limited",
+      "sector": "formulations",
+      "subsector": "specialty_generics",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Sun Pharmaceutical Industries Limited",
+        "Sun Pharmaceutical Industries Ltd",
+        "Sun Pharmaceutical Industries Ltd.",
+        "Sun Pharmaceutical",
+        "Sun Pharma"
+      ]
+    },
+    {
+      "company_id": "dr_reddys",
+      "name": "Dr. Reddy's Laboratories Limited",
+      "sector": "formulations",
+      "subsector": "generics",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Dr. Reddy's Laboratories Limited",
+        "Dr. Reddy's Laboratories Ltd",
+        "Dr Reddy's Laboratories Ltd",
+        "Dr. Reddy's Laboratories",
+        "Dr. Reddy's",
+        "Dr Reddy's",
+        "DRL"
+      ]
+    },
+    {
+      "company_id": "cipla",
+      "name": "Cipla Limited",
+      "sector": "formulations",
+      "subsector": "respiratory_generics",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Cipla Limited",
+        "Cipla Ltd",
+        "Cipla Ltd.",
+        "Cipla"
+      ]
+    },
+    {
+      "company_id": "aurobindo_pharma",
+      "name": "Aurobindo Pharma Limited",
+      "sector": "api_bulk_drug",
+      "subsector": "api_and_formulations",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Aurobindo Pharma Limited",
+        "Aurobindo Pharma Ltd",
+        "Aurobindo Pharma"
+      ]
+    },
+    {
+      "company_id": "divis_labs",
+      "name": "Divi's Laboratories Limited",
+      "sector": "api_bulk_drug",
+      "subsector": "custom_synthesis",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Divi's Laboratories Limited",
+        "Divi's Laboratories Ltd",
+        "Divi's Laboratories",
+        "Divis Laboratories Ltd",
+        "Divis Laboratories",
+        "Divi's Labs"
+      ]
+    },
+    {
+      "company_id": "lupin",
+      "name": "Lupin Limited",
+      "sector": "formulations",
+      "subsector": "generics",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Lupin Limited",
+        "Lupin Ltd",
+        "Lupin Ltd.",
+        "Lupin"
+      ]
+    },
+    {
+      "company_id": "biocon",
+      "name": "Biocon Limited",
+      "sector": "biotechnology",
+      "subsector": "biosimilars",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Biocon Limited",
+        "Biocon Ltd",
+        "Biocon"
+      ]
+    },
+    {
+      "company_id": "apollo_hospitals",
+      "name": "Apollo Hospitals Enterprise Limited",
+      "sector": "hospitals_healthcare",
+      "subsector": "multispeciality_chain",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Apollo Hospitals Enterprise Limited",
+        "Apollo Hospitals Enterprise Ltd",
+        "Apollo Hospitals Enterprise",
+        "Apollo Hospitals"
+      ]
+    },
+    {
+      "company_id": "fortis_healthcare",
+      "name": "Fortis Healthcare Limited",
+      "sector": "hospitals_healthcare",
+      "subsector": "multispeciality_chain",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Fortis Healthcare Limited",
+        "Fortis Healthcare Ltd",
+        "Fortis Healthcare"
+      ]
+    },
+    {
+      "company_id": "dabur_india",
+      "name": "Dabur India Limited",
+      "sector": "ayurveda",
+      "subsector": "consumer_ayurveda",
+      "fiscal_year_end_month": 3,
+      "aliases": [
+        "Dabur India Limited",
+        "Dabur India Ltd",
+        "Dabur India",
+        "Dabur"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Optional advanced OCR — install only when you want Surya as the engine for
+# poor-quality scans. Without these, the OCR router transparently falls back
+# to PaddleOCR for every page.
+#
+# Disk footprint: ~3 GB total (PyTorch wheel + transformers + Surya weights
+# downloaded on first import). On Python 3.12 with CUDA 12.x, Surya runs on
+# the GPU automatically (e.g. RTX 5070 Ti).
+#
+# Install:
+#     pip install -r pdf_parser/requirements-advanced.txt
+#
+# After install, verify with:
+#     python -c "from pdf_parser.extractors.surya_ocr import is_available; print(is_available())"
+# Should print ``True``.
+
+surya-ocr>=0.6
+torch>=2.2
+transformers>=4.40

@@ -1,0 +1,146 @@
+{
+  "_meta": {
+    "sector": "medical_devices",
+    "description": "KPIs for Indian medical-device / diagnostics-equipment firms.",
+    "schema_version": 1
+  },
+  "kpis": [
+    {
+      "kpi_key": "devices_revenue_total",
+      "label": "Medical devices revenue",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "medical devices revenue",
+        "devices business",
+        "devices revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "segment revenue line for medical devices",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "domestic_export_revenue_pct",
+      "label": "Domestic vs export revenue mix",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "domestic vs export",
+        "geographic revenue split"
+      ],
+      "synonyms": [],
+      "rule_hint": "domestic_revenue / total_revenue * 100; export_revenue / total_revenue * 100",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "rnd_pct_revenue",
+      "label": "R&D as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "R&D as % of revenue",
+        "R&D / revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "rnd_total / revenue_total * 100",
+      "page_hint": "research and development"
+    },
+    {
+      "kpi_key": "patents_filed_count",
+      "label": "Patents filed (during the year)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "patents filed",
+        "patent applications",
+        "new patent filings"
+      ],
+      "synonyms": [],
+      "rule_hint": "intellectual property section",
+      "page_hint": "intellectual property, R&D"
+    },
+    {
+      "kpi_key": "patents_granted_count",
+      "label": "Patents granted (cumulative)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "patents granted",
+        "patents in force"
+      ],
+      "synonyms": [],
+      "rule_hint": "intellectual property section",
+      "page_hint": "intellectual property"
+    },
+    {
+      "kpi_key": "number_of_devices_approved",
+      "label": "Devices approved (cumulative)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "devices approved",
+        "regulatory approvals",
+        "approved devices",
+        "510(k) clearances"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory affairs section",
+      "page_hint": "regulatory affairs, R&D"
+    },
+    {
+      "kpi_key": "iso_certifications_count",
+      "label": "ISO certifications",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "ISO certifications",
+        "ISO 13485",
+        "quality certifications"
+      ],
+      "synonyms": [],
+      "rule_hint": "quality / regulatory section",
+      "page_hint": "regulatory and quality"
+    },
+    {
+      "kpi_key": "ce_certifications_count",
+      "label": "CE-marked products",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "CE marked",
+        "CE certifications",
+        "CE marking"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory section",
+      "page_hint": "regulatory affairs"
+    },
+    {
+      "kpi_key": "capex_total",
+      "label": "Capital expenditure (total)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "capital expenditure",
+        "capex"
+      ],
+      "synonyms": [],
+      "rule_hint": "cash flow from investing activities",
+      "page_hint": "cash flow statement"
+    },
+    {
+      "kpi_key": "installed_capacity_units",
+      "label": "Installed device capacity",
+      "unit": "units_per_year",
+      "dtype": "float",
+      "aliases": [
+        "installed capacity",
+        "device manufacturing capacity",
+        "production capacity"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations / capacity section",
+      "page_hint": "operations"
+    }
+  ]
+}

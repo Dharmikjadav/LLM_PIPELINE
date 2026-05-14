@@ -1,0 +1,13 @@
+pymupdf>=1.23.0
+pdfplumber>=0.10.0
+pdf2image>=1.16.0
+Pillow>=10.0.0
+tqdm>=4.65.0
+
+# Phase 1 OCR pipeline:
+# pypdfium2 — alternative renderer, faster than fitz on bulk render
+# opencv-python-headless — preprocessing (CLAHE, deskew, denoise, sharpen)
+# numpy — array ops shared by renderer + preproc + OCR adapters
+pypdfium2>=4.20.0
+opencv-python-headless>=4.8.0
+numpy>=1.24.0

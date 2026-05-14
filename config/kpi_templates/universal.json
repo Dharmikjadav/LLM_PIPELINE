@@ -1,0 +1,85 @@
+{
+  "_meta": {
+    "sector": "universal",
+    "description": "KPIs that every Indian biopharma annual report carries regardless of sector. Loaded in addition to the sector-specific template.",
+    "schema_version": 1
+  },
+  "kpis": [
+    {
+      "kpi_key": "revenue_total",
+      "label": "Total revenue",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "revenue from operations",
+        "total revenue",
+        "total income",
+        "net sales",
+        "turnover"
+      ],
+      "synonyms": ["sales", "income"],
+      "rule_hint": "balance-sheet 'Revenue from operations' grand total OR P&L top line",
+      "page_hint": "financial highlights, statement of profit and loss"
+    },
+    {
+      "kpi_key": "ebitda",
+      "label": "EBITDA",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "EBITDA",
+        "Earnings before interest, tax, depreciation and amortisation",
+        "operating profit before depreciation"
+      ],
+      "synonyms": ["operating EBITDA", "core EBITDA"],
+      "rule_hint": "label match in financial highlights table",
+      "page_hint": "financial highlights"
+    },
+    {
+      "kpi_key": "pat",
+      "label": "Profit after tax",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "profit after tax",
+        "PAT",
+        "net profit",
+        "profit for the year",
+        "profit for the period"
+      ],
+      "synonyms": ["bottom line", "net income"],
+      "rule_hint": "P&L final line",
+      "page_hint": "statement of profit and loss"
+    },
+    {
+      "kpi_key": "total_employees",
+      "label": "Total employees",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "total employees",
+        "permanent employees",
+        "number of employees",
+        "headcount",
+        "workforce",
+        "people strength"
+      ],
+      "synonyms": [],
+      "rule_hint": "BRSR / human capital section, 'permanent employees' total row",
+      "page_hint": "human capital, BRSR principle 5"
+    },
+    {
+      "kpi_key": "total_assets",
+      "label": "Total assets",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "total assets",
+        "TOTAL ASSETS"
+      ],
+      "synonyms": [],
+      "rule_hint": "balance sheet grand total of asset side",
+      "page_hint": "consolidated balance sheet"
+    }
+  ]
+}

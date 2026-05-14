@@ -1,0 +1,244 @@
+{
+  "_meta": {
+    "document": "Sun Pharmaceutical Industries Ltd. Annual Report 2022-23",
+    "doc_id":   "sun_pharma_ar_2023",
+    "fiscal_year_end_month": 3,
+    "schema_version": 1,
+    "description": "Ground-truth tuples for Step 12 regression. Each entry should be verified against the actual PDF before treating the suite as canonical — entries with \"calibration\":\"tentative\" use estimates from public coverage and must be confirmed by the reviewer.",
+    "value_units": {
+      "currency_inr": "stored in plain INR (not Cr or Mn). 1 Cr = 1e7. Match against KPIRow.value (which the normalizer also expresses in plain INR).",
+      "percent":      "stored as the percentage value, e.g. 7.5 for 7.5%.",
+      "count":        "stored as the integer count.",
+      "ratio":        "stored as the ratio float."
+    },
+    "match_rules": {
+      "kpi_key":     "must equal KPIRow.kpi_canonical",
+      "period":      "must equal KPIRow.year (canonical, e.g. \"FY2023\")",
+      "value":       "must lie within (1 - tolerance) * value .. (1 + tolerance) * value",
+      "tolerance":   "default 0.02 (2%). Override per-tuple where the published rounding is coarser.",
+      "exact_quote": "if non-empty, must substring-match KPIRow.exact_quote after whitespace + casing normalisation",
+      "page":        "informational; mismatches are reported but do not fail the match"
+    },
+    "calibration": {
+      "tentative": "values inferred from public summary figures; the reviewer must open the PDF and confirm.",
+      "verified":  "the reviewer has opened the cited page and confirmed the value + quote."
+    }
+  },
+  "tuples": [
+
+    { "kpi_key": "revenue_total", "period": "FY2023", "value": 4.39e11, "tolerance": 0.05,
+      "exact_quote": "", "page": 8, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated revenue from operations FY23 ~ ₹43,886 Cr." },
+
+    { "kpi_key": "revenue_total", "period": "FY2022", "value": 3.87e11, "tolerance": 0.05,
+      "exact_quote": "", "page": 8, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated revenue from operations FY22 ~ ₹38,654 Cr." },
+
+    { "kpi_key": "ebitda", "period": "FY2023", "value": 1.218e11, "tolerance": 0.05,
+      "exact_quote": "", "page": 9, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated EBITDA FY23 ~ ₹12,189 Cr." },
+
+    { "kpi_key": "ebitda", "period": "FY2022", "value": 9.94e10, "tolerance": 0.05,
+      "exact_quote": "", "page": 9, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated EBITDA FY22 ~ ₹9,943 Cr." },
+
+    { "kpi_key": "pat", "period": "FY2023", "value": 8.47e10, "tolerance": 0.05,
+      "exact_quote": "", "page": 9, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated PAT FY23 ~ ₹8,474 Cr." },
+
+    { "kpi_key": "pat", "period": "FY2022", "value": 3.27e10, "tolerance": 0.05,
+      "exact_quote": "", "page": 9, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated PAT FY22 ~ ₹3,273 Cr (impacted by exceptional items)." },
+
+    { "kpi_key": "total_employees", "period": "FY2023", "value": 38000, "tolerance": 0.10,
+      "exact_quote": "", "page": 60, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Sun Pharma reported ~38,000 permanent employees in FY23. Verify on BRSR Principle 5 page." },
+
+    { "kpi_key": "total_assets", "period": "FY2023", "value": 6.5e11, "tolerance": 0.10,
+      "exact_quote": "", "page": 220, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated total assets ~ ₹65,000 Cr (rough). Verify on BS." },
+
+    { "kpi_key": "rnd_pct_revenue", "period": "FY2023", "value": 7.0, "tolerance": 0.30,
+      "exact_quote": "", "page": 36, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Sun Pharma R&D as % of revenue typically 6–8% in FY23." },
+
+    { "kpi_key": "rnd_pct_revenue", "period": "FY2022", "value": 7.4, "tolerance": 0.30,
+      "exact_quote": "", "page": 36, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "FY22 R&D % similar to FY23." },
+
+    { "kpi_key": "rnd_total", "period": "FY2023", "value": 3.05e10, "tolerance": 0.10,
+      "exact_quote": "", "page": 36, "source_type": "table",
+      "calibration": "tentative",
+      "notes": "Consolidated R&D expenditure FY23 ~ ₹3,050 Cr." },
+
+    { "kpi_key": "formulation_sales_total", "period": "FY2023", "value": 3.95e11, "tolerance": 0.10,
+      "exact_quote": "", "page": 30, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Formulations as the dominant business segment." },
+
+    { "kpi_key": "formulation_sales_us", "period": "FY2023", "value": 1.36e11, "tolerance": 0.10,
+      "exact_quote": "", "page": 32, "source_type": "table",
+      "calibration": "tentative",
+      "notes": "US business — Sun Pharma's largest geographic market." },
+
+    { "kpi_key": "formulation_sales_domestic", "period": "FY2023", "value": 1.30e11, "tolerance": 0.10,
+      "exact_quote": "", "page": 32, "source_type": "table",
+      "calibration": "tentative",
+      "notes": "India formulations / domestic branded business." },
+
+    { "kpi_key": "formulation_sales_emerging_markets", "period": "FY2023", "value": 6.7e10, "tolerance": 0.10,
+      "exact_quote": "", "page": 32, "source_type": "table",
+      "calibration": "tentative",
+      "notes": "Emerging markets revenue." },
+
+    { "kpi_key": "formulation_sales_rest_of_world", "period": "FY2023", "value": 5.6e10, "tolerance": 0.15,
+      "exact_quote": "", "page": 32, "source_type": "table",
+      "calibration": "tentative",
+      "notes": "RoW / Western Europe + others." },
+
+    { "kpi_key": "anda_filings_count", "period": "FY2023", "value": 720, "tolerance": 0.10,
+      "exact_quote": "", "page": 38, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Cumulative ANDA filings ~ 720 by end of FY23." },
+
+    { "kpi_key": "anda_approvals_count", "period": "FY2023", "value": 580, "tolerance": 0.10,
+      "exact_quote": "", "page": 38, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Cumulative ANDA approvals." },
+
+    { "kpi_key": "dmf_filings_count", "period": "FY2023", "value": 215, "tolerance": 0.15,
+      "exact_quote": "", "page": 38, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Cumulative DMF filings." },
+
+    { "kpi_key": "manufacturing_facilities_count", "period": "FY2023", "value": 43, "tolerance": 0.10,
+      "exact_quote": "", "page": 4, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Sun Pharma operates ~43 manufacturing facilities globally." },
+
+    { "kpi_key": "usfda_inspections_count", "period": "FY2023", "value": 8, "tolerance": 0.50,
+      "exact_quote": "", "page": 39, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "USFDA inspections during the fiscal — wide tolerance because of low magnitude." },
+
+    { "kpi_key": "tablets_capsules_capacity_units", "period": "FY2023", "value": 47.0, "tolerance": 0.20,
+      "exact_quote": "", "page": 40, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Installed tablet/capsule capacity in billion units." },
+
+    { "kpi_key": "capex_total", "period": "FY2023", "value": 1.2e10, "tolerance": 0.15,
+      "exact_quote": "", "page": 270, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Capex ~ ₹1,200 Cr; from cash flow from investing activities." },
+
+    { "kpi_key": "employees_rnd_count", "period": "FY2023", "value": 2700, "tolerance": 0.20,
+      "exact_quote": "", "page": 36, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Scientists + R&D headcount." },
+
+    { "kpi_key": "domestic_export_revenue_pct", "period": "FY2023",
+      "value": 30.0, "tolerance": 0.10,
+      "kpi_name": "Domestic share",
+      "exact_quote": "", "page": 32, "source_type": "computed",
+      "calibration": "tentative",
+      "notes": "Domestic share of revenue ~30%." },
+
+    { "kpi_key": "domestic_export_revenue_pct", "period": "FY2023",
+      "value": 70.0, "tolerance": 0.10,
+      "kpi_name": "Export share",
+      "exact_quote": "", "page": 32, "source_type": "computed",
+      "calibration": "tentative",
+      "notes": "Export share ~70%." },
+
+    { "kpi_key": "revenue_total", "period": "FY2023", "value": 4.39e11, "tolerance": 0.10,
+      "exact_quote": "", "page": 200, "source_type": "table",
+      "is_consolidated": false, "calibration": "tentative",
+      "notes": "Standalone revenue from operations FY23 — should be lower than consolidated." },
+
+    { "kpi_key": "ebitda", "period": "FY2023", "value": 1.0e11, "tolerance": 0.20,
+      "exact_quote": "", "page": 200, "source_type": "table",
+      "is_consolidated": false, "calibration": "tentative",
+      "notes": "Standalone EBITDA FY23." },
+
+    { "kpi_key": "pat", "period": "FY2023", "value": 4.5e10, "tolerance": 0.20,
+      "exact_quote": "", "page": 201, "source_type": "table",
+      "is_consolidated": false, "calibration": "tentative",
+      "notes": "Standalone PAT FY23." },
+
+    { "kpi_key": "rnd_pct_revenue", "period": "FY2021", "value": 6.5, "tolerance": 0.40,
+      "exact_quote": "", "page": 36, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "FY21 R&D % from comparison columns of multi-year tables." },
+
+    { "kpi_key": "revenue_total", "period": "FY2021", "value": 3.34e11, "tolerance": 0.10,
+      "exact_quote": "", "page": 8, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated revenue FY21 ~ ₹33,498 Cr (from 5-year highlights)." },
+
+    { "kpi_key": "ebitda", "period": "FY2021", "value": 8.06e10, "tolerance": 0.10,
+      "exact_quote": "", "page": 9, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated EBITDA FY21." },
+
+    { "kpi_key": "pat", "period": "FY2021", "value": 2.93e10, "tolerance": 0.15,
+      "exact_quote": "", "page": 9, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "Consolidated PAT FY21." },
+
+    { "kpi_key": "total_employees", "period": "FY2022", "value": 36500, "tolerance": 0.15,
+      "exact_quote": "", "page": 60, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "FY22 permanent employees." },
+
+    { "kpi_key": "rnd_total", "period": "FY2022", "value": 2.86e10, "tolerance": 0.10,
+      "exact_quote": "", "page": 36, "source_type": "table",
+      "calibration": "tentative",
+      "notes": "Consolidated R&D expenditure FY22." },
+
+    { "kpi_key": "formulation_sales_us", "period": "FY2022", "value": 1.18e11, "tolerance": 0.10,
+      "exact_quote": "", "page": 32, "source_type": "table",
+      "calibration": "tentative",
+      "notes": "US formulations FY22." },
+
+    { "kpi_key": "formulation_sales_domestic", "period": "FY2022", "value": 1.16e11, "tolerance": 0.10,
+      "exact_quote": "", "page": 32, "source_type": "table",
+      "calibration": "tentative",
+      "notes": "Domestic / India formulations FY22." },
+
+    { "kpi_key": "manufacturing_facilities_count", "period": "FY2022", "value": 43, "tolerance": 0.10,
+      "exact_quote": "", "page": 4, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Manufacturing footprint stable year-over-year." },
+
+    { "kpi_key": "anda_filings_count", "period": "FY2022", "value": 700, "tolerance": 0.10,
+      "exact_quote": "", "page": 38, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Cumulative ANDA filings end-FY22." },
+
+    { "kpi_key": "anda_approvals_count", "period": "FY2022", "value": 555, "tolerance": 0.10,
+      "exact_quote": "", "page": 38, "source_type": "*",
+      "calibration": "tentative",
+      "notes": "Cumulative ANDA approvals end-FY22." },
+
+    { "kpi_key": "capex_total", "period": "FY2022", "value": 9.0e9, "tolerance": 0.20,
+      "exact_quote": "", "page": 270, "source_type": "table",
+      "is_consolidated": true, "calibration": "tentative",
+      "notes": "FY22 capex ~ ₹900 Cr." },
+
+    { "kpi_key": "rnd_total", "period": "FY2021", "value": 2.5e10, "tolerance": 0.15,
+      "exact_quote": "", "page": 36, "source_type": "table",
+      "calibration": "tentative",
+      "notes": "FY21 R&D expenditure." }
+
+  ]
+}

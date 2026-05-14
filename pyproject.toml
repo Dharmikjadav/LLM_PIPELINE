@@ -1,0 +1,20 @@
+# Project-wide pytest config. Kept tiny on purpose.
+#
+# Each pipeline module has its own venv + requirements.txt; we don't try to
+# define a global build/install spec here. This file exists only so pytest
+# picks up the [tool.pytest.ini_options] section below.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Suppress the intentional warnings our test suite triggers when it exercises
+# failure paths (Ollama-down, model-missing, HTTP-5xx, etc.). Real pipeline
+# runs still print these — they're only silenced under pytest.
+filterwarnings = [
+    # Tests that exercise our own warnings.warn() failure paths
+    "ignore:QueryParser:UserWarning",
+    "ignore:\\[ollama\\]:UserWarning",
+    "ignore:\\[page_classifier\\]:UserWarning",
+    # Third-party deprecations we don't control
+    "ignore::DeprecationWarning:PyPDF2",
+]

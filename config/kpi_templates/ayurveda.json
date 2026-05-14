@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "sector": "ayurveda",
+    "description": "KPIs for Indian ayurveda / consumer-wellness firms (Dabur, Himalaya).",
+    "schema_version": 1
+  },
+  "kpis": [
+    {
+      "kpi_key": "ayurveda_revenue_total",
+      "label": "Ayurveda / health-care revenue",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "ayurveda revenue",
+        "health care revenue",
+        "healthcare segment revenue",
+        "ayurvedic products revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "segment revenue line for healthcare / ayurveda",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "otc_revenue_pct",
+      "label": "OTC revenue share",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "OTC revenue",
+        "over the counter revenue",
+        "OTC business"
+      ],
+      "synonyms": [],
+      "rule_hint": "channel mix table",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "brand_count",
+      "label": "Brands marketed",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "brands",
+        "number of brands",
+        "brand portfolio",
+        "power brands"
+      ],
+      "synonyms": [],
+      "rule_hint": "brand portfolio section",
+      "page_hint": "brand portfolio"
+    },
+    {
+      "kpi_key": "domestic_export_revenue_pct",
+      "label": "Domestic vs export revenue mix",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "domestic vs export",
+        "international business",
+        "geographic revenue split"
+      ],
+      "synonyms": [],
+      "rule_hint": "domestic_revenue / total_revenue * 100",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "distribution_outlets_count",
+      "label": "Retail distribution outlets",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "retail outlets",
+        "distribution outlets",
+        "retail reach",
+        "outlets covered"
+      ],
+      "synonyms": [],
+      "rule_hint": "distribution / sales section",
+      "page_hint": "distribution"
+    },
+    {
+      "kpi_key": "ad_promo_spend_pct_revenue",
+      "label": "Advertising & promotion spend as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "advertising and promotion",
+        "A&P spend",
+        "advertising and sales promotion"
+      ],
+      "synonyms": [],
+      "rule_hint": "P&L A&P line / revenue * 100",
+      "page_hint": "statement of profit and loss"
+    },
+    {
+      "kpi_key": "capex_total",
+      "label": "Capital expenditure (total)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "capital expenditure",
+        "capex"
+      ],
+      "synonyms": [],
+      "rule_hint": "cash flow from investing activities",
+      "page_hint": "cash flow statement"
+    }
+  ]
+}

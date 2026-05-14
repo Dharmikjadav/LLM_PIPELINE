@@ -1,0 +1,65 @@
+# Generated pipeline data
+sessions/
+logs/
+output/
+.qa_test_logdir
+.qa_test_logdir/
+
+# Per-module generated outputs
+*/output/
+pdf_parser/output/
+table_engine/output/
+hierarchy_detector/output/
+tree_index/output/
+vision_engine/output/
+kpi_engine/output/
+block_index/output/
+borderless_engine/output/
+liteparse_engine/output/
+region_router/output/
+relationship_engine/output/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+pdf_parser/venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.claude/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / local config
+.env
+.env.*
+*.local
+
+# Large / binary inputs
+*.pdf
+!pageindex_core/sample/*.pdf

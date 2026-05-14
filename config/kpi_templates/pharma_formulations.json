@@ -1,0 +1,248 @@
+{
+  "_meta": {
+    "sector": "formulations",
+    "description": "Operational + R&D KPIs for Indian generic / specialty formulation pharma firms (Sun Pharma, Dr. Reddy's, Cipla, Lupin).",
+    "schema_version": 1
+  },
+  "kpis": [
+    {
+      "kpi_key": "rnd_pct_revenue",
+      "label": "R&D as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "R&D as % of revenue",
+        "R&D as percentage of revenue",
+        "R&D / revenue",
+        "research and development as a percentage of revenue",
+        "R&D spend as % of sales",
+        "R&D to sales ratio"
+      ],
+      "synonyms": ["research intensity", "R&D ratio"],
+      "rule_hint": "rnd_total / revenue_total * 100",
+      "page_hint": "research and development"
+    },
+    {
+      "kpi_key": "rnd_total",
+      "label": "Total R&D expenditure",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "R&D expenditure",
+        "research and development expenditure",
+        "research and development expense",
+        "total R&D spend",
+        "investment in R&D"
+      ],
+      "synonyms": ["research outlay"],
+      "rule_hint": "R&D expense line item in P&L or notes",
+      "page_hint": "research and development, notes to accounts"
+    },
+    {
+      "kpi_key": "formulation_sales_total",
+      "label": "Formulation sales (total)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "formulation sales",
+        "formulations revenue",
+        "finished dosage formulations revenue",
+        "formulations business"
+      ],
+      "synonyms": [],
+      "rule_hint": "segment/business revenue line for formulations",
+      "page_hint": "business segments, segmental performance"
+    },
+    {
+      "kpi_key": "formulation_sales_domestic",
+      "label": "Domestic formulation sales (India)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "India formulations",
+        "domestic formulations",
+        "domestic sales",
+        "branded formulations India"
+      ],
+      "synonyms": ["IPM business", "domestic business"],
+      "rule_hint": "geography breakdown row 'India' under formulations",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "formulation_sales_us",
+      "label": "US formulation sales",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "US formulations",
+        "United States formulations",
+        "US generics revenue",
+        "US business"
+      ],
+      "synonyms": ["North America revenue"],
+      "rule_hint": "geography breakdown row 'United States' / 'US'",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "formulation_sales_emerging_markets",
+      "label": "Emerging markets formulation sales",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "emerging markets",
+        "emerging markets revenue",
+        "emerging markets business"
+      ],
+      "synonyms": ["EM revenue"],
+      "rule_hint": "geography breakdown row labelled 'Emerging Markets'",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "formulation_sales_rest_of_world",
+      "label": "Rest of world formulation sales",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "rest of the world",
+        "rest of world",
+        "RoW",
+        "RoW business",
+        "other markets"
+      ],
+      "synonyms": [],
+      "rule_hint": "geography breakdown row 'Rest of World'",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "domestic_export_revenue_pct",
+      "label": "Domestic vs export revenue mix",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "domestic vs export",
+        "domestic and export revenue",
+        "geographic revenue split"
+      ],
+      "synonyms": ["India / overseas mix"],
+      "rule_hint": "domestic_revenue / total_revenue * 100; export_revenue / total_revenue * 100; should sum to ~100",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "anda_filings_count",
+      "label": "ANDA filings (cumulative)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "ANDA filings",
+        "ANDAs filed",
+        "ANDA submissions",
+        "abbreviated new drug applications filed"
+      ],
+      "synonyms": ["ANDA pipeline"],
+      "rule_hint": "regulatory affairs / R&D pipeline section",
+      "page_hint": "regulatory affairs, R&D pipeline"
+    },
+    {
+      "kpi_key": "anda_approvals_count",
+      "label": "ANDA approvals (cumulative)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "ANDA approvals",
+        "ANDAs approved",
+        "abbreviated new drug applications approved"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory affairs section",
+      "page_hint": "regulatory affairs, R&D pipeline"
+    },
+    {
+      "kpi_key": "dmf_filings_count",
+      "label": "DMF filings (cumulative)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "DMF filings",
+        "drug master files filed",
+        "DMFs"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory affairs section",
+      "page_hint": "regulatory affairs, API pipeline"
+    },
+    {
+      "kpi_key": "manufacturing_facilities_count",
+      "label": "Manufacturing facilities (count)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "manufacturing facilities",
+        "manufacturing plants",
+        "manufacturing sites",
+        "production facilities"
+      ],
+      "synonyms": ["plants", "sites"],
+      "rule_hint": "operations / manufacturing section count",
+      "page_hint": "operations, manufacturing footprint"
+    },
+    {
+      "kpi_key": "usfda_inspections_count",
+      "label": "USFDA inspections during the year",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "USFDA inspections",
+        "FDA inspections",
+        "US FDA audits"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory compliance section",
+      "page_hint": "regulatory compliance"
+    },
+    {
+      "kpi_key": "tablets_capsules_capacity_units",
+      "label": "Tablets / capsules installed capacity",
+      "unit": "units_billion",
+      "dtype": "float",
+      "aliases": [
+        "tablets and capsules capacity",
+        "installed capacity tablets",
+        "tablet manufacturing capacity",
+        "billion units capacity"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations capacity table",
+      "page_hint": "operations, manufacturing capacity"
+    },
+    {
+      "kpi_key": "capex_total",
+      "label": "Capital expenditure (total)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "capital expenditure",
+        "capex",
+        "additions to property, plant and equipment",
+        "capital investment"
+      ],
+      "synonyms": ["investment in fixed assets"],
+      "rule_hint": "cash flow from investing activities, additions to PPE+CWIP",
+      "page_hint": "cash flow statement, notes to accounts"
+    },
+    {
+      "kpi_key": "employees_rnd_count",
+      "label": "R&D employees / scientists",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "R&D employees",
+        "scientists",
+        "R&D headcount",
+        "research staff"
+      ],
+      "synonyms": ["research employees"],
+      "rule_hint": "human capital / R&D section",
+      "page_hint": "research and development, human capital"
+    }
+  ]
+}

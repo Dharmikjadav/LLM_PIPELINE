@@ -1,0 +1,222 @@
+{
+  "_meta": {
+    "sector": "hospitals_healthcare",
+    "description": "KPIs for Indian hospital chains (Apollo Hospitals, Fortis Healthcare).",
+    "schema_version": 1
+  },
+  "kpis": [
+    {
+      "kpi_key": "arpob",
+      "label": "Average revenue per occupied bed (ARPOB)",
+      "unit": "INR_per_day",
+      "dtype": "currency",
+      "aliases": [
+        "ARPOB",
+        "average revenue per occupied bed",
+        "revenue per occupied bed per day"
+      ],
+      "synonyms": [],
+      "rule_hint": "operational metrics dashboard",
+      "page_hint": "operational highlights, key metrics"
+    },
+    {
+      "kpi_key": "occupancy_rate_pct",
+      "label": "Bed occupancy rate",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "occupancy rate",
+        "bed occupancy",
+        "occupancy percentage",
+        "average occupancy"
+      ],
+      "synonyms": [],
+      "rule_hint": "operational metrics dashboard",
+      "page_hint": "operational highlights"
+    },
+    {
+      "kpi_key": "alos",
+      "label": "Average length of stay (ALOS)",
+      "unit": "days",
+      "dtype": "float",
+      "aliases": [
+        "ALOS",
+        "average length of stay",
+        "length of stay"
+      ],
+      "synonyms": [],
+      "rule_hint": "operational metrics dashboard",
+      "page_hint": "operational highlights"
+    },
+    {
+      "kpi_key": "operational_beds_total",
+      "label": "Operational beds (total)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "operational beds",
+        "total beds",
+        "number of beds",
+        "bed capacity"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations / capacity section",
+      "page_hint": "operations, network"
+    },
+    {
+      "kpi_key": "inpatient_revenue_pct",
+      "label": "Inpatient revenue share",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "inpatient revenue",
+        "IP revenue",
+        "inpatient revenue share"
+      ],
+      "synonyms": [],
+      "rule_hint": "revenue mix table",
+      "page_hint": "business segments, revenue mix"
+    },
+    {
+      "kpi_key": "outpatient_revenue_pct",
+      "label": "Outpatient revenue share",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "outpatient revenue",
+        "OP revenue",
+        "outpatient revenue share"
+      ],
+      "synonyms": [],
+      "rule_hint": "revenue mix table",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "international_patient_revenue_pct",
+      "label": "International patient revenue share",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "international patients",
+        "international patient revenue",
+        "medical tourism revenue",
+        "overseas patients"
+      ],
+      "synonyms": [],
+      "rule_hint": "revenue mix or operational metrics",
+      "page_hint": "business overview"
+    },
+    {
+      "kpi_key": "doctors_count",
+      "label": "Doctors / consultants (count)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "doctors",
+        "consultants",
+        "physicians",
+        "medical professionals"
+      ],
+      "synonyms": [],
+      "rule_hint": "human capital section",
+      "page_hint": "human capital"
+    },
+    {
+      "kpi_key": "nurses_count",
+      "label": "Nurses (count)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "nurses",
+        "nursing staff"
+      ],
+      "synonyms": [],
+      "rule_hint": "human capital section",
+      "page_hint": "human capital"
+    },
+    {
+      "kpi_key": "paramedical_staff_count",
+      "label": "Paramedical / support staff",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "paramedical",
+        "paramedical staff",
+        "support staff",
+        "allied health"
+      ],
+      "synonyms": [],
+      "rule_hint": "human capital section",
+      "page_hint": "human capital"
+    },
+    {
+      "kpi_key": "number_of_hospitals",
+      "label": "Hospitals in the network",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "hospitals",
+        "number of hospitals",
+        "hospital network"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations / network section",
+      "page_hint": "network, operations"
+    },
+    {
+      "kpi_key": "number_of_clinics",
+      "label": "Clinics / day-care centres",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "clinics",
+        "number of clinics",
+        "day care centres",
+        "primary clinics"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations / network section",
+      "page_hint": "network, operations"
+    },
+    {
+      "kpi_key": "ebitda_per_bed",
+      "label": "EBITDA per bed",
+      "unit": "INR_per_year",
+      "dtype": "currency",
+      "aliases": [
+        "EBITDA per bed",
+        "earnings per bed"
+      ],
+      "synonyms": [],
+      "rule_hint": "ebitda / operational_beds_total",
+      "page_hint": "financial highlights"
+    },
+    {
+      "kpi_key": "capex_total",
+      "label": "Capital expenditure (total)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "capital expenditure",
+        "capex",
+        "additions to property, plant and equipment"
+      ],
+      "synonyms": [],
+      "rule_hint": "cash flow from investing activities",
+      "page_hint": "cash flow statement"
+    },
+    {
+      "kpi_key": "revenue_per_doctor",
+      "label": "Revenue per doctor",
+      "unit": "INR_per_year",
+      "dtype": "currency",
+      "aliases": [
+        "revenue per doctor",
+        "revenue per consultant"
+      ],
+      "synonyms": [],
+      "rule_hint": "revenue_total / doctors_count",
+      "page_hint": "operational highlights"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "_meta": {
+    "sector": "animal_health",
+    "description": "KPIs for Indian animal-health / veterinary-pharma firms.",
+    "schema_version": 1
+  },
+  "kpis": [
+    {
+      "kpi_key": "animal_health_revenue_total",
+      "label": "Animal-health revenue",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "animal health revenue",
+        "veterinary revenue",
+        "animal pharma business"
+      ],
+      "synonyms": [],
+      "rule_hint": "segment revenue line for animal health",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "companion_animal_revenue_pct",
+      "label": "Companion-animal revenue share",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "companion animal revenue",
+        "pet care revenue",
+        "companion animals"
+      ],
+      "synonyms": [],
+      "rule_hint": "sub-segment revenue split for companion animals / total animal_health_revenue * 100",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "livestock_revenue_pct",
+      "label": "Livestock / production-animal revenue share",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "livestock revenue",
+        "production animal revenue",
+        "farm animal revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "sub-segment revenue split for livestock / total animal_health_revenue * 100",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "domestic_export_revenue_pct",
+      "label": "Domestic vs export revenue mix",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "domestic vs export",
+        "geographic revenue split"
+      ],
+      "synonyms": [],
+      "rule_hint": "domestic_revenue / total_revenue * 100",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "number_of_products_marketed",
+      "label": "Products marketed",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "products marketed",
+        "products in portfolio",
+        "SKUs",
+        "product portfolio"
+      ],
+      "synonyms": [],
+      "rule_hint": "business overview section",
+      "page_hint": "product portfolio"
+    },
+    {
+      "kpi_key": "capex_total",
+      "label": "Capital expenditure (total)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "capital expenditure",
+        "capex"
+      ],
+      "synonyms": [],
+      "rule_hint": "cash flow from investing activities",
+      "page_hint": "cash flow statement"
+    },
+    {
+      "kpi_key": "rnd_pct_revenue",
+      "label": "R&D as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "R&D as % of revenue",
+        "R&D / revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "rnd_total / revenue_total * 100",
+      "page_hint": "research and development"
+    },
+    {
+      "kpi_key": "distribution_network_size",
+      "label": "Distribution network size",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "distributors",
+        "distribution network",
+        "channel partners",
+        "vet clinics covered"
+      ],
+      "synonyms": [],
+      "rule_hint": "distribution / sales section",
+      "page_hint": "distribution"
+    }
+  ]
+}

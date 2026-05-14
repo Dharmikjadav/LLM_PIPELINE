@@ -1,0 +1,122 @@
+{
+  "_meta": {
+    "sector": "nutraceuticals",
+    "description": "KPIs for Indian nutraceutical / functional-foods firms.",
+    "schema_version": 1
+  },
+  "kpis": [
+    {
+      "kpi_key": "otc_revenue_pct",
+      "label": "OTC revenue share",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "OTC revenue",
+        "over-the-counter revenue",
+        "OTC business",
+        "OTC sales"
+      ],
+      "synonyms": [],
+      "rule_hint": "channel mix table",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "brand_count",
+      "label": "Brands marketed",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "brands",
+        "number of brands",
+        "brand portfolio",
+        "power brands"
+      ],
+      "synonyms": [],
+      "rule_hint": "brand portfolio section",
+      "page_hint": "brand portfolio, business overview"
+    },
+    {
+      "kpi_key": "distribution_outlets_count",
+      "label": "Retail distribution outlets",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "retail outlets",
+        "distribution outlets",
+        "retail reach",
+        "outlets covered"
+      ],
+      "synonyms": ["retail footprint"],
+      "rule_hint": "distribution / sales section",
+      "page_hint": "distribution"
+    },
+    {
+      "kpi_key": "domestic_export_revenue_pct",
+      "label": "Domestic vs export revenue mix",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "domestic vs export",
+        "geographic revenue split"
+      ],
+      "synonyms": [],
+      "rule_hint": "domestic_revenue / total_revenue * 100; export_revenue / total_revenue * 100",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "ad_promo_spend_pct_revenue",
+      "label": "Advertising & promotion spend as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "advertising and promotion",
+        "A&P spend",
+        "marketing spend",
+        "advertising and sales promotion"
+      ],
+      "synonyms": [],
+      "rule_hint": "P&L 'Advertising and sales promotion' / revenue * 100",
+      "page_hint": "statement of profit and loss, notes"
+    },
+    {
+      "kpi_key": "capex_total",
+      "label": "Capital expenditure (total)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "capital expenditure",
+        "capex"
+      ],
+      "synonyms": [],
+      "rule_hint": "cash flow from investing activities",
+      "page_hint": "cash flow statement"
+    },
+    {
+      "kpi_key": "capacity_utilization_pct",
+      "label": "Capacity utilization",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "capacity utilization",
+        "capacity utilisation",
+        "plant utilization"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations capacity table",
+      "page_hint": "operations"
+    },
+    {
+      "kpi_key": "rnd_pct_revenue",
+      "label": "R&D as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "R&D as % of revenue",
+        "R&D / revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "rnd_total / revenue_total * 100",
+      "page_hint": "research and development"
+    }
+  ]
+}

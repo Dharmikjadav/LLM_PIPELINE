@@ -1,0 +1,239 @@
+{
+  "_meta": {
+    "sector": "api_bulk_drug",
+    "description": "KPIs for Indian API / bulk-drug manufacturers (Divi's, Aurobindo).",
+    "schema_version": 1
+  },
+  "kpis": [
+    {
+      "kpi_key": "rnd_pct_revenue",
+      "label": "R&D as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "R&D as % of revenue",
+        "R&D / revenue",
+        "research and development as a percentage of revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "rnd_total / revenue_total * 100",
+      "page_hint": "research and development"
+    },
+    {
+      "kpi_key": "api_revenue_total",
+      "label": "API / bulk-drug revenue",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "API revenue",
+        "active pharmaceutical ingredients revenue",
+        "bulk drug revenue",
+        "API sales",
+        "API business"
+      ],
+      "synonyms": [],
+      "rule_hint": "segment revenue line for APIs",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "api_export_pct",
+      "label": "API exports as % of API revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "API exports",
+        "API export percentage",
+        "exports as a percentage of API revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "api_export_revenue / api_revenue_total * 100",
+      "page_hint": "geographic mix, API segment"
+    },
+    {
+      "kpi_key": "api_dmf_filings_count",
+      "label": "DMF filings (API)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "DMF filings",
+        "DMFs filed",
+        "drug master files filed"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory affairs section",
+      "page_hint": "regulatory affairs"
+    },
+    {
+      "kpi_key": "api_dmf_approvals_count",
+      "label": "DMF approvals (API)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "DMF approvals",
+        "DMFs approved"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory affairs section",
+      "page_hint": "regulatory affairs"
+    },
+    {
+      "kpi_key": "cep_certificates_count",
+      "label": "CEP / COS certificates",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "CEP certificates",
+        "Certificate of Suitability",
+        "EDQM CEP",
+        "COS"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory affairs / Europe approvals",
+      "page_hint": "regulatory affairs"
+    },
+    {
+      "kpi_key": "usdmf_count",
+      "label": "USDMF filings",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "US DMF",
+        "USDMF",
+        "US drug master files"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory affairs / US filings",
+      "page_hint": "regulatory affairs"
+    },
+    {
+      "kpi_key": "installed_capacity_tonnes",
+      "label": "Installed API capacity",
+      "unit": "tonnes",
+      "dtype": "float",
+      "aliases": [
+        "installed capacity",
+        "API capacity",
+        "manufacturing capacity",
+        "reactor volume",
+        "installed reactor capacity"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations / capacity section",
+      "page_hint": "operations, manufacturing"
+    },
+    {
+      "kpi_key": "capacity_utilization_pct",
+      "label": "Capacity utilization",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "capacity utilization",
+        "capacity utilisation",
+        "plant utilization"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations capacity table",
+      "page_hint": "operations"
+    },
+    {
+      "kpi_key": "raw_material_cost_pct_revenue",
+      "label": "Raw material cost as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "cost of materials consumed",
+        "raw material cost",
+        "raw materials as a percentage of revenue"
+      ],
+      "synonyms": ["material intensity"],
+      "rule_hint": "P&L 'Cost of materials consumed' / revenue * 100",
+      "page_hint": "statement of profit and loss"
+    },
+    {
+      "kpi_key": "power_fuel_cost_pct_revenue",
+      "label": "Power & fuel cost as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "power and fuel",
+        "energy cost",
+        "power and fuel as a percentage of revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "P&L power & fuel line / revenue * 100",
+      "page_hint": "statement of profit and loss, notes"
+    },
+    {
+      "kpi_key": "environment_cost_total",
+      "label": "Environment-related capex / opex",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "environment cost",
+        "ETP investment",
+        "effluent treatment plant investment",
+        "environmental compliance spend"
+      ],
+      "synonyms": [],
+      "rule_hint": "BRSR principle 6 / sustainability section",
+      "page_hint": "sustainability, BRSR"
+    },
+    {
+      "kpi_key": "number_of_apis_in_pipeline",
+      "label": "APIs in pipeline",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "APIs in pipeline",
+        "API pipeline",
+        "APIs under development"
+      ],
+      "synonyms": [],
+      "rule_hint": "R&D pipeline section",
+      "page_hint": "research and development"
+    },
+    {
+      "kpi_key": "number_of_apis_commercialized",
+      "label": "APIs commercialised",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "APIs commercialised",
+        "APIs commercialized",
+        "APIs marketed",
+        "commercial APIs"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations / API portfolio section",
+      "page_hint": "business overview"
+    },
+    {
+      "kpi_key": "capex_total",
+      "label": "Capital expenditure (total)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "capital expenditure",
+        "capex",
+        "additions to property, plant and equipment"
+      ],
+      "synonyms": [],
+      "rule_hint": "cash flow from investing activities",
+      "page_hint": "cash flow statement"
+    },
+    {
+      "kpi_key": "number_of_manufacturing_plants",
+      "label": "Manufacturing plants",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "manufacturing plants",
+        "manufacturing facilities",
+        "production sites"
+      ],
+      "synonyms": [],
+      "rule_hint": "operations section",
+      "page_hint": "operations, manufacturing footprint"
+    }
+  ]
+}

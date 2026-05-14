@@ -1,0 +1,19 @@
+# Hybrid retrieval — install only when you want semantic re-ranking on top
+# of PageIndex tree search. Without these, queries fall back to PageIndex
+# only and the rest of the system continues to work.
+#
+# Disk footprint: ~3 GB (torch wheel + sentence-transformers + faiss-cpu +
+# the BGE-M3 + CLIP model weights, downloaded on first use).
+#
+# Install:
+#     pip install -r hybrid_retrieval/requirements.txt
+#
+# After install, verify with:
+#     python -c "from hybrid_retrieval import HYBRID_AVAILABLE; print(HYBRID_AVAILABLE)"
+# Should print ``True``.
+
+torch>=2.0
+sentence-transformers>=2.7
+faiss-cpu>=1.7.4
+huggingface_hub>=0.20
+Pillow>=10.0

@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "sector": "ophthalmic",
+    "description": "KPIs for Indian ophthalmic / eye-care speciality pharma firms.",
+    "schema_version": 1
+  },
+  "kpis": [
+    {
+      "kpi_key": "ophthalmic_revenue_total",
+      "label": "Ophthalmic revenue",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "ophthalmic revenue",
+        "ophthalmics revenue",
+        "eye care revenue",
+        "ophthalmic business"
+      ],
+      "synonyms": [],
+      "rule_hint": "segment revenue line for ophthalmic",
+      "page_hint": "business segments"
+    },
+    {
+      "kpi_key": "anda_filings_ophthalmic",
+      "label": "ANDA filings (ophthalmic)",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "ANDA filings ophthalmic",
+        "ophthalmic ANDA filings",
+        "ANDA filings for ophthalmic"
+      ],
+      "synonyms": [],
+      "rule_hint": "regulatory section",
+      "page_hint": "regulatory affairs"
+    },
+    {
+      "kpi_key": "ophthalmic_products_marketed_count",
+      "label": "Ophthalmic products marketed",
+      "unit": "count",
+      "dtype": "int",
+      "aliases": [
+        "ophthalmic products marketed",
+        "ophthalmic products in portfolio",
+        "ophthalmic SKUs"
+      ],
+      "synonyms": [],
+      "rule_hint": "business overview / portfolio section",
+      "page_hint": "product portfolio"
+    },
+    {
+      "kpi_key": "domestic_export_revenue_pct",
+      "label": "Domestic vs export revenue mix",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "domestic vs export",
+        "geographic revenue split"
+      ],
+      "synonyms": [],
+      "rule_hint": "domestic_revenue / total_revenue * 100; export_revenue / total_revenue * 100",
+      "page_hint": "geographic mix"
+    },
+    {
+      "kpi_key": "capex_total",
+      "label": "Capital expenditure (total)",
+      "unit": "INR_cr",
+      "dtype": "currency",
+      "aliases": [
+        "capital expenditure",
+        "capex"
+      ],
+      "synonyms": [],
+      "rule_hint": "cash flow from investing activities",
+      "page_hint": "cash flow statement"
+    },
+    {
+      "kpi_key": "rnd_pct_revenue",
+      "label": "R&D as % of revenue",
+      "unit": "percent",
+      "dtype": "percent",
+      "aliases": [
+        "R&D as % of revenue",
+        "R&D / revenue"
+      ],
+      "synonyms": [],
+      "rule_hint": "rnd_total / revenue_total * 100",
+      "page_hint": "research and development"
+    }
+  ]
+}
